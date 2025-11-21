@@ -1,0 +1,16 @@
+{
+  "internal_error": "Internal server error",
+  "not_found": "Resource not found",
+  "user": {
+    "not_found": "User not found",
+    "already_exists": "User with this login already exists",
+    "created_successfully": "User created successfully",
+    "updated_successfully": "User updated successfully",
+    "deleted_successfully": "User deleted successfully"
+  },
+  "auth": {
+    "invalid_credentials": "Invalid login or password",
+    "unauthorized": "Unauthorized access",
+    "login_success": "Login successful"
+  }
+}

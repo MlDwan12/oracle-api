@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json.schemastore.org/nest-schematics",
+  "schematics": {
+    "clean-module": {
+      "description": "Generate DDD-style clean architecture module",
+      "factory": "./clean-module/index#cleanModule"
+    }
+  }
+}
